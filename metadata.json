@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard EO",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response Command Centre integrating satellite/UAV imagery, multimodal detection, 10m-target georeferencing, and multi-agent rescue planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
